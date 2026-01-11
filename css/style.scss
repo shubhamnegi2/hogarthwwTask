@@ -1,0 +1,162 @@
+$color_1: #1d1d1f;
+$color_2: #86868b;
+$color_3: #fff;
+$font-family_1: -apple-system, Helvetica, Arial, sans-serif;
+$background-color_1: #f5f5f7;
+$background-color_2: #fff;
+$background-color_3: #000;
+$background-color_4: #0072e3;
+
+body {
+    background-color: $background-color_1;
+    font-family: $font-family_1;
+    color: $color_1;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1068px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.hero {
+    margin-top: 50px;
+}
+
+.product-section {
+    margin-top: 100px;
+}
+
+.hero__title {
+    font-weight: 700;
+    font-size: 90px;
+    color: $color_1;
+    margin-bottom: 0;
+}
+
+.hero__description {
+    color: $color_2;
+    font-size: 23px;
+    margin: 0px 20px;
+    font-weight: 600;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between;
+
+    .product-card {
+        &:first-child {
+            background-color: $background-color_3;
+            color: $color_3;
+        }
+
+        .product-content {
+            padding: 30px 0px;
+        }
+
+        &:last-child {
+            .product-content {
+                padding-top: 15px;
+            }
+        }
+    }
+}
+
+.product-card {
+    width: 100%;
+    max-width: calc(50% - 15px);
+    border-radius: 20px;
+    margin-bottom: 15px;
+    background-color: $background-color_2;
+    overflow: hidden;
+}
+
+.product-title {
+    margin-bottom: 0;
+}
+
+.product-desc {
+    font-size: 25px;
+    font-weight: 600;
+    margin: 10px 0px;
+}
+
+.product-price {
+    margin: 20px 0px;
+}
+
+.product-image {
+    img {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+.product-btn {
+    background-color: $background-color_4;
+    border-radius: 20px;
+    padding: 8px 20px;
+    border: none;
+    color: $color_3;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+.product-btn-container {
+    a {
+        margin-left: 10px;
+        text-decoration: none;
+        font-size: 14px;
+
+        i {
+            font-size: 10px;
+        }
+    }
+}
+
+@media (max-width: 1068px) {
+    .container {
+        width: 90%;
+        max-width: 1068px;
+    }
+
+    .hero__title {
+        font-size: 60px;
+    }
+
+    .hero__description {
+        font-size: 17px;
+    }
+
+    .product-desc {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 734px) {
+    .hero__title {
+        font-size: 40px;
+    }
+
+    .hero__description {
+        font-size: 16px;
+    }
+
+    .product-card {
+        max-width: 100%;
+    }
+
+    .product-section {
+        margin-top: 80px;
+    }
+}
